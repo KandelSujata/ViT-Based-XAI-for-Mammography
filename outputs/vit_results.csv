@@ -1,0 +1,2 @@
+Model,Threshold,Accuracy,AUC_ROC,Recall,Precision,F1,Balanced_Acc,MCC,TP,TN,FP,FN
+ViT_Mammography,0.5051,0.5426,0.5656,0.6522,0.4433,0.5279,0.5621,0.1227,180,202,226,96

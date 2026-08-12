@@ -1,0 +1,69 @@
+# ============================================================
+# requirements.txt
+# ViT-Based XAI for Mammographic Breast Cancer Classification
+# University of Wolverhampton — MRes Cybersecurity Dissertation
+# Sujata Kandel, 2026
+#
+# Tested on:
+#   Python  3.10
+#   OS      Windows 11 Pro (CPU only — no CUDA required)
+#   CPU     Intel N97, 16 GB RAM
+#
+# Install with:
+#   pip install -r requirements.txt
+# ============================================================
+
+# ── Core deep learning ──────────────────────────────────────
+tensorflow==2.21.0
+keras                        # bundled with TF 2.21 — listed for clarity
+
+# ── Computer vision ─────────────────────────────────────────
+opencv-python==4.10.0.84     # cv2.IMREAD_COLOR, cv2.COLOR_BGR2RGB, cv2.resize
+
+# ── Numerical computing ─────────────────────────────────────
+numpy==1.26.4
+pandas==2.2.2
+
+# ── Machine learning utilities ───────────────────────────────
+scikit-learn==1.5.1          # train_test_split, compute_class_weight,
+                             # accuracy_score, roc_auc_score, confusion_matrix,
+                             # matthews_corrcoef, balanced_accuracy_score
+
+# ── Gradient boosting (used in baseline comparison cells) ───
+xgboost==2.1.1
+
+# ── Plotting and visualisation ───────────────────────────────
+matplotlib==3.9.2
+seaborn==0.13.2
+
+# ── Progress bars ────────────────────────────────────────────
+tqdm==4.66.5
+
+# ── Jupyter environment ──────────────────────────────────────
+jupyter==1.1.1
+notebook==7.2.2
+ipykernel==6.29.5
+
+# ── Utilities ────────────────────────────────────────────────
+Pillow==10.4.0               # image I/O fallback
+scipy==1.14.1                # used internally by sklearn
+
+# ============================================================
+# Notes
+# ============================================================
+# 1. TensorFlow 2.21.0 does NOT require GPU or CUDA.
+#    It runs entirely on CPU — this is the tested configuration.
+#
+# 2. Do NOT install torch or torchvision — this project uses
+#    TensorFlow/Keras only. Installing both causes conflicts.
+#
+# 3. If you are on macOS Apple Silicon (M1/M2/M3), replace
+#    tensorflow==2.21.0 with tensorflow-macos and
+#    tensorflow-metal for GPU acceleration.
+#
+# 4. If pip install fails on Windows for opencv-python, try:
+#    pip install opencv-python-headless==4.10.0.84
+#
+# 5. Python version must be 3.10.x — TF 2.21 is not
+#    compatible with Python 3.12+.
+# ============================================================

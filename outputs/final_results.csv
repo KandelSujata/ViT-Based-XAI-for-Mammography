@@ -1,0 +1,2 @@
+Model,Threshold,Accuracy,AUC_ROC,Recall,Precision,F1,Balanced_Acc,MCC,TP,TN,FP,FN
+EfficientNetB0,0.5487,0.7045,0.7454,0.6268,0.6223,0.6245,0.6907,0.381,173,323,105,103
