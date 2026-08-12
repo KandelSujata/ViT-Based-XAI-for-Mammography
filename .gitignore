@@ -1,0 +1,22 @@
+﻿# Model weights - too large for GitHub
+*.keras
+*.h5
+
+# Raw dataset images
+Data/jpeg/
+csv/
+
+# Numpy binary files
+*.npy
+
+# Python environment
+mammography-env/
+__pycache__/
+*.pyc
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# OS files
+Thumbs.db
+desktop.ini
